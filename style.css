@@ -1,0 +1,172 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+
+ }
+
+ header{
+    background-image: linear-gradient(to top, rgb(255, 255, 255), rgba(0, 0, 0, 0.135) 50%);
+border-bottom: 1px solid rgba(128, 128, 128, 0.941);
+display: flex;
+padding: 40px 100px;
+justify-content: space-between;
+align-items: flex-start;
+ }
+
+
+ .ikonat a {
+color: black;
+font-size: 18px;
+text-decoration: none;
+
+ }
+
+
+ .ikonat  {
+display: flex;
+align-items: center;
+width: 800px;
+justify-content:center;
+ }
+
+header form{
+border: 1px solid gray;
+border-radius: 30px;
+background-color: white;
+margin: 20px;
+
+ }
+header input{
+padding: 12px 20px;
+border: none;
+font-size: 17px;
+margin: 5px;
+background-color: transparent;
+border-right: 1px solid gray;
+
+ }
+
+#kerko {
+    background-color: red;
+    padding: 17px;
+    color: white;
+    border-radius: 50%;
+    border: none;
+margin-right: 9px;
+
+ }
+
+ header span{
+    display: flex;
+align-items: center;
+width: 10%;
+justify-content: space-between;
+
+ }
+
+ span button,  main h2 button{
+
+color: black;
+   background-color: lightgray;
+    padding: 17px;
+  
+    border-radius: 50%;
+    border: none;
+margin-right: 9px;
+
+ }
+ main
+{
+    padding: 30px 100px;
+  
+ }
+
+  main h2{
+    padding: 20px 0px;
+  
+ }
+
+
+  .apartamentet{
+   
+    display: flex;
+    justify-content: space-between;
+   
+  
+ }
+
+ .apartament{
+
+   position: relative;
+
+  
+ }
+
+ .apartament img{
+    border-radius: 25px;
+   
+ }
+
+  .apartament h3{
+font-size: 17px;
+   color: rgba(0, 0, 0, 0.694);
+   padding: 7px 0px;
+ }
+
+ .apartament button{
+    background-color: transparent;
+    border: none;
+    font-size: 25px;
+    position: relative;
+    top: -220px;
+    left: 135px;
+    color: white;
+   
+ }
+
+
+ footer{
+    background-color: #F7F7F7;
+    padding: 50px;
+
+ }
+ footer h4{
+    font-size: 30px;
+    margin-bottom: 30px;
+   
+ }
+
+ footer p{
+    font-size: 18px;
+   text-decoration: underline;
+   text-underline-offset: 20px;
+   margin-bottom: 25px;
+   text-decoration-color: gray ;
+ }
+
+ .location, .support {
+    display: flex;
+   padding-top: 20px ;
+   padding-bottom: 50px;
+   justify-content: space-between;
+ }
+footer ul{
+    list-style: none;
+   
+ }
+ footer ul li{
+    margin-bottom: 15px;
+    
+ }
+
+.support{
+   border-bottom: 1px solid lightgray;
+ }
+ 
+ .apartamentet a{
+ text-decoration: none;
+ color: black;
+ }
+ 
